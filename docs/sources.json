@@ -1,0 +1,77 @@
+{
+  "cifar10_ResNet20": {
+    "weights": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Pretrained_model/model_cifar10_ResNet20.h5",
+    "weights_sha256": "6fef3939a27bc29e50de652ad6687e18a14a643c775f873b0a5584a9162f36db",
+    "test_sha256": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831",
+    "features_test_sha256": "bfb6449ddb5ed8687478d0d06e868519ed9eded25641a2feb16d3d125a56742d",
+    "output_probability_sha256": "60df2383d16323127028296ffa367728d2c3456735296189abb0c54f84dd9e12",
+    "output_probability_source": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Fault_clusters/cifar10_ResNet20/output_probability.npy",
+    "features_test_source": "https://drive.usercontent.google.com/download?id=1juuUzz3GVE4kdJMieJ9AIHrz6glRhw6-&export=download&confirm=t"
+  },
+  "cifar10_12conv": {
+    "weights": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Pretrained_model/model_cifar10_12Conv.h5",
+    "weights_sha256": "d55d6106de352c7a92d8abde19031b23a21e38772222326158c4d4e53681b354",
+    "test_sha256": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831",
+    "features_test_sha256": "bfb6449ddb5ed8687478d0d06e868519ed9eded25641a2feb16d3d125a56742d",
+    "output_probability_sha256": "bca534ef4b8a2ccf75c6bdf96a03e2290f5b193593eed08fffb54d97ee07a343",
+    "output_probability_source": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Fault_clusters/cifar10_12conv/output_probability.npy",
+    "features_test_source": "https://drive.usercontent.google.com/download?id=1sQtEDa9_Sntdq5np5N1jjID4TCtEEEx4&export=download&confirm=t"
+  },
+  "SVHN_LeNet5": {
+    "weights": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Pretrained_model/model_SVHN_LeNet5.h5",
+    "weights_sha256": "4c9044bb7bcbc636fad0bfa416f8763d29e3c2ef9b3ee5d98abccba77d17323a",
+    "test_sha256": "cdce80dfb2a2c4c6160906d0bd7c68ec5a99d7ca4831afa54f09182025b6a75b",
+    "features_test_sha256": "7224ef5fbb56e81d8f08f04f19d094f0c1af1cc14ee022fe43babffa1d76a856",
+    "output_probability_sha256": "a792ee9e59abf9d7b557fee47c7751b5271e23c93018470e3d49a29905aa1126",
+    "output_probability_source": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Fault_clusters/SVHN_LeNet5/output_probability.npy",
+    "features_test_source": "https://drive.usercontent.google.com/download?id=1R-VEdyjFO8PTChtIf5mfn4xYr4BljFAM&export=download&confirm=t"
+  },
+  "Fashion_mnist_LeNet4": {
+    "weights": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Pretrained_model/model_Fashion_mnist_LeNet4.h5",
+    "weights_sha256": "fd1a167be4921afaa4c8c62d66ec981633f5d33b0884c8d3cfe50a6d108d6a13",
+    "test_sha256": "346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073",
+    "features_test_sha256": "cdee1acc706fcdc51dd82025914ce44574a3eba8aad565b8ed87aadaa7cccbbd",
+    "output_probability_sha256": "f6d356aeb31db9b4bd75fc55cf9006f2b11cbe1b10ad2d38a571c1cec1e39fab",
+    "output_probability_source": "https://raw.githubusercontent.com/GIST-NJU/SETS/09a2f518092f0cfeb401a0e2cad7be02afac8cb6/Input_data/Fault_clusters/Fashion_mnist_LeNet4/output_probability.npy",
+    "features_test_source": "https://drive.google.com/file/d/1O1KWRnznUPHnMq1G456or4dqD6VmaxXs/view"
+  },
+  "CIFAR100_ResNet32": {
+    "original_url": "https://cave.cs.toronto.edu/kriz/cifar-100-python.tar.gz",
+    "architecture_git_blob": "c8aa4417638130a5c3d7d2ef6963ad8326f92528",
+    "weights": "https://github.com/chenyaofo/pytorch-cifar-models/releases/download/resnet/cifar100_resnet32-84213ce6.pt",
+    "published_accuracy": "https://github.com/chenyaofo/pytorch-cifar-models#cifar-100",
+    "observed_dataset_sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+    "observed_weight_sha256": "84213ce69c556d1e3b983dc13d154a92d4132113592eae55215a656f62bfb896",
+    "architecture_sha256": "885b8fd2ccfb8ee27c02d3a382e2951622fdcbc2af2bbca375aaf71d40f5f246",
+    "architecture_source": "https://github.com/chenyaofo/pytorch-cifar-models",
+    "architecture_url": "https://raw.githubusercontent.com/chenyaofo/pytorch-cifar-models/master/pytorch_cifar_models/resnet.py"
+  },
+  "ImageNetV2_ResNet50": {
+    "dataset_release": "https://huggingface.co/datasets/vaishaal/ImageNetV2/resolve/d626240/imagenetv2-matched-frequency.tar.gz",
+    "weights": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+    "official_preprocess": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html",
+    "observed_dataset_sha256": "f0c37fdf925916b19ea1323cd9a2208cdb6959ba2c32eef2a7fc393835c9ca7c",
+    "observed_weight_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+  },
+  "Food-101": {
+    "dataset": "https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/",
+    "weights": "https://huggingface.co/nateraw/food/tree/8991abd49ea01ebf502aeda51d4f12a59c603e01",
+    "weights_sha256": "33d6b7d44c0bb524fbb6f6d3b7d1f7c8d7c703b58882bf2a845355d9411f566d"
+  },
+  "DTD": {
+    "dataset": "https://www.robots.ox.ac.uk/~vgg/data/dtd/download/dtd-r1.0.1.tar.gz",
+    "name": "OpenAI CLIP ViT-B/32",
+    "revision": "a1d071733d7111c9c014f024669f959182114e33",
+    "weight_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "source": "https://github.com/openai/CLIP/tree/a1d071733d7111c9c014f024669f959182114e33",
+    "weight_url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt"
+  },
+  "FGVC-Aircraft": {
+    "dataset": "https://www.robots.ox.ac.uk/~vgg/data/fgvc-aircraft/archives/fgvc-aircraft-2013b.tar.gz",
+    "name": "OpenAI CLIP ViT-B/32",
+    "revision": "a1d071733d7111c9c014f024669f959182114e33",
+    "weight_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "source": "https://github.com/openai/CLIP/tree/a1d071733d7111c9c014f024669f959182114e33",
+    "weight_url": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt"
+  }
+}
