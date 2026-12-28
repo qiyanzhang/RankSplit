@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="475" viewBox="0 0 1120 475" font-family="Arial, sans-serif">
+<title>Error gain over fixed review</title>
+<rect width="1120" height="475" fill="white"/>
+<text x="22" y="34" text-anchor="start" fill="#152c43" font-size="22" font-weight="700">Error gain over fixed review</text>
+<text x="22" y="60" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">Updated minus fixed. Positive numbers indicate more errors found.</text>
+<text x="20" y="137" text-anchor="start" fill="#152c43" font-size="14" font-weight="400">CIFAR-10 / ResNet20</text>
+<path d="M20,160 L1100,160" stroke="#cad5dd" stroke-width="1"/>
+<text x="20" y="192" text-anchor="start" fill="#152c43" font-size="14" font-weight="400">CIFAR-10 / 12Conv</text>
+<path d="M20,215 L1100,215" stroke="#cad5dd" stroke-width="1"/>
+<text x="20" y="247" text-anchor="start" fill="#152c43" font-size="14" font-weight="400">SVHN / LeNet5</text>
+<path d="M20,270 L1100,270" stroke="#cad5dd" stroke-width="1"/>
+<text x="20" y="302" text-anchor="start" fill="#152c43" font-size="14" font-weight="400">Fashion-MNIST / LeNet4</text>
+<path d="M20,325 L1100,325" stroke="#cad5dd" stroke-width="1"/>
+<text x="20" y="357" text-anchor="start" fill="#152c43" font-size="14" font-weight="400">CIFAR-100 / ResNet32</text>
+<path d="M20,380 L1100,380" stroke="#cad5dd" stroke-width="1"/>
+<text x="20" y="412" text-anchor="start" fill="#152c43" font-size="14" font-weight="400">ImageNetV2 / ResNet50</text>
+<path d="M20,435 L1100,435" stroke="#cad5dd" stroke-width="1"/>
+<text x="350" y="98" text-anchor="middle" fill="#152c43" font-size="16" font-weight="700">B = 100</text>
+<path d="M230.0,110 L230.0,435" stroke="#cad5dd" stroke-width="1"/>
+<text x="230.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">-10</text>
+<path d="M350.0,110 L350.0,435" stroke="#152c43" stroke-width="1"/>
+<text x="350.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">0</text>
+<path d="M470.0,110 L470.0,435" stroke="#cad5dd" stroke-width="1"/>
+<text x="470.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">10</text>
+<path d="M350.0,132 L374.0,132" stroke="#006a73" stroke-width="11"/>
+<text x="381.0" y="137" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+2</text>
+<path d="M350.0,187 L362.0,187" stroke="#006a73" stroke-width="11"/>
+<text x="369.0" y="192" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+1</text>
+<path d="M350.0,242 L338.0,242" stroke="#b1491c" stroke-width="11"/>
+<text x="331.0" y="247" text-anchor="end" fill="#b1491c" font-size="14" font-weight="700">-1</text>
+<path d="M350.0,297 L350.0,297" stroke="#006a73" stroke-width="11"/>
+<text x="357.0" y="302" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">0</text>
+<path d="M350.0,352 L350.0,352" stroke="#006a73" stroke-width="11"/>
+<text x="357.0" y="357" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">0</text>
+<path d="M350.0,407 L362.0,407" stroke="#006a73" stroke-width="11"/>
+<text x="369.0" y="412" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+1</text>
+<text x="645" y="98" text-anchor="middle" fill="#152c43" font-size="16" font-weight="700">B = 300</text>
+<path d="M525.0,110 L525.0,435" stroke="#cad5dd" stroke-width="1"/>
+<text x="525.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">-10</text>
+<path d="M645.0,110 L645.0,435" stroke="#152c43" stroke-width="1"/>
+<text x="645.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">0</text>
+<path d="M765.0,110 L765.0,435" stroke="#cad5dd" stroke-width="1"/>
+<text x="765.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">10</text>
+<path d="M645.0,132 L669.0,132" stroke="#006a73" stroke-width="11"/>
+<text x="676.0" y="137" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+2</text>
+<path d="M645.0,187 L693.0,187" stroke="#006a73" stroke-width="11"/>
+<text x="700.0" y="192" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+4</text>
+<path d="M645.0,242 L681.0,242" stroke="#006a73" stroke-width="11"/>
+<text x="688.0" y="247" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+3</text>
+<path d="M645.0,297 L705.0,297" stroke="#006a73" stroke-width="11"/>
+<text x="712.0" y="302" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+5</text>
+<path d="M645.0,352 L693.0,352" stroke="#006a73" stroke-width="11"/>
+<text x="700.0" y="357" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+4</text>
+<path d="M645.0,407 L621.0,407" stroke="#b1491c" stroke-width="11"/>
+<text x="614.0" y="412" text-anchor="end" fill="#b1491c" font-size="14" font-weight="700">-2</text>
+<text x="940" y="98" text-anchor="middle" fill="#152c43" font-size="16" font-weight="700">B = 500</text>
+<path d="M820.0,110 L820.0,435" stroke="#cad5dd" stroke-width="1"/>
+<text x="820.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">-10</text>
+<path d="M940.0,110 L940.0,435" stroke="#152c43" stroke-width="1"/>
+<text x="940.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">0</text>
+<path d="M1060.0,110 L1060.0,435" stroke="#cad5dd" stroke-width="1"/>
+<text x="1060.0" y="455" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">10</text>
+<path d="M940.0,132 L964.0,132" stroke="#006a73" stroke-width="11"/>
+<text x="971.0" y="137" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+2</text>
+<path d="M940.0,187 L1048.0,187" stroke="#006a73" stroke-width="11"/>
+<text x="1055.0" y="192" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+9</text>
+<path d="M940.0,242 L988.0,242" stroke="#006a73" stroke-width="11"/>
+<text x="995.0" y="247" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+4</text>
+<path d="M940.0,297 L1036.0,297" stroke="#006a73" stroke-width="11"/>
+<text x="1043.0" y="302" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+8</text>
+<path d="M940.0,352 L1012.0,352" stroke="#006a73" stroke-width="11"/>
+<text x="1019.0" y="357" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+6</text>
+<path d="M940.0,407 L1024.0,407" stroke="#006a73" stroke-width="11"/>
+<text x="1031.0" y="412" text-anchor="start" fill="#006a73" font-size="14" font-weight="700">+7</text>
+</svg>

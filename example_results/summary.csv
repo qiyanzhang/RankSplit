@@ -1,0 +1,11 @@
+measure,n,value,paper
+Gain over Uniform-3 (pp),18,1.5259259259259261,1.53
+Evaluation gain over Uniform-3 (pp),6,0.4777777777777778,0.48
+Gain over MSR-6B (pp),18,1.6,1.6
+Evaluation gain over MSR-6B (pp),6,1.1111111111111112,1.11
+Updated minus fixed (pp),18,0.8629629629629629,0.86
+Updated minus random (pp),18,0.9723456790123457,0.97
+fixed crossing coverage (%),18,52.438847415718854,52.44
+updated crossing coverage (%),18,87.7290935262044,87.73
+8B minus 6B (errors),18,0.7777777777777778,0.78
+8B minus 6B (pp),18,0.2888888888888889,0.29

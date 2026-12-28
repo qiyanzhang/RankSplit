@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="475" viewBox="0 0 1120 475" font-family="Arial, sans-serif">
+<title>Query demand and error discovery at B = 300</title>
+<rect width="1120" height="475" fill="white"/>
+<text x="22" y="34" text-anchor="start" fill="#152c43" font-size="22" font-weight="700">Query demand and error discovery at B = 300</text>
+<text x="22" y="60" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">The markers show errors found. Horizontal position gives extra image–view evaluations on a logarithmic scale.</text>
+<text x="24" y="101" text-anchor="start" fill="#152c43" font-size="17" font-weight="700">CIFAR-100 / ResNet32</text>
+<path d="M150.0,118 L150.0,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="150.0" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">1,000</text>
+<path d="M265.0,118 L265.0,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="265.0" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">10,000</text>
+<path d="M380.0,118 L380.0,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="380.0" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">100,000</text>
+<path d="M460.3815504986421,118 L460.3815504986421,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="460.3815504986421" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">500,000</text>
+<text x="24" y="153" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">LR</text>
+<path d="M150.0,148 L159.10584329547683,148" stroke="#152c43" stroke-width="2"/>
+<circle cx="159.10584329547683" cy="148" r="5" fill="#152c43"/>
+<text x="169.10584329547683" y="153" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">257</text>
+<text x="159.10584329547683" y="170" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,200 queries</text>
+<text x="24" y="212" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">Uniform-3</text>
+<path d="M150.0,207 L179.35633808688019,207" stroke="#152c43" stroke-width="2"/>
+<circle cx="179.35633808688019" cy="207" r="5" fill="#152c43"/>
+<text x="189.35633808688019" y="212" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">260</text>
+<text x="179.35633808688019" y="229" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,800 queries</text>
+<text x="24" y="271" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">MSR-6B</text>
+<path d="M150.0,266 L179.35633808688019,266" stroke="#152c43" stroke-width="2"/>
+<circle cx="179.35633808688019" cy="266" r="5" fill="#152c43"/>
+<text x="189.35633808688019" y="271" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">258</text>
+<text x="179.35633808688019" y="288" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,800 queries</text>
+<text x="24" y="330" text-anchor="start" fill="#006a73" font-size="15" font-weight="700">RankSplit</text>
+<path d="M150.0,325 L179.35633808688019,325" stroke="#006a73" stroke-width="2"/>
+<circle cx="179.35633808688019" cy="325" r="5" fill="#006a73"/>
+<text x="189.35633808688019" y="330" text-anchor="start" fill="#006a73" font-size="15" font-weight="700">263</text>
+<text x="179.35633808688019" y="347" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,800 queries</text>
+<text x="24" y="389" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">Full-MSR</text>
+<path d="M150.0,384 L447.9724298080474,384" stroke="#152c43" stroke-width="2"/>
+<circle cx="447.9724298080474" cy="384" r="5" fill="#152c43"/>
+<text x="457.9724298080474" y="389" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">282</text>
+<text x="447.9724298080474" y="406" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">390,000 queries</text>
+<text x="579" y="101" text-anchor="start" fill="#152c43" font-size="17" font-weight="700">ImageNetV2 / ResNet50</text>
+<path d="M705.0,118 L705.0,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="705.0" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">1,000</text>
+<path d="M820.0,118 L820.0,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="820.0" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">10,000</text>
+<path d="M935.0,118 L935.0,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="935.0" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">100,000</text>
+<path d="M1015.3815504986421,118 L1015.3815504986421,418" stroke="#cad5dd" stroke-width="1"/>
+<text x="1015.3815504986421" y="446" text-anchor="middle" fill="#152c43" font-size="13" font-weight="400">500,000</text>
+<text x="579" y="153" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">LR</text>
+<path d="M705.0,148 L714.1058432954768,148" stroke="#152c43" stroke-width="2"/>
+<circle cx="714.1058432954768" cy="148" r="5" fill="#152c43"/>
+<text x="724.1058432954768" y="153" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">255</text>
+<text x="714.1058432954768" y="170" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,200 queries</text>
+<text x="579" y="212" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">Uniform-3</text>
+<path d="M705.0,207 L734.3563380868802,207" stroke="#152c43" stroke-width="2"/>
+<circle cx="734.3563380868802" cy="207" r="5" fill="#152c43"/>
+<text x="744.3563380868802" y="212" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">254</text>
+<text x="734.3563380868802" y="229" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,800 queries</text>
+<text x="579" y="271" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">MSR-6B</text>
+<path d="M705.0,266 L734.3563380868802,266" stroke="#152c43" stroke-width="2"/>
+<circle cx="734.3563380868802" cy="266" r="5" fill="#152c43"/>
+<text x="744.3563380868802" y="271" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">256</text>
+<text x="734.3563380868802" y="288" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,800 queries</text>
+<text x="579" y="330" text-anchor="start" fill="#006a73" font-size="15" font-weight="700">RankSplit</text>
+<path d="M705.0,325 L734.3563380868802,325" stroke="#006a73" stroke-width="2"/>
+<circle cx="734.3563380868802" cy="325" r="5" fill="#006a73"/>
+<text x="744.3563380868802" y="330" text-anchor="start" fill="#006a73" font-size="15" font-weight="700">253</text>
+<text x="734.3563380868802" y="347" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">1,800 queries</text>
+<text x="579" y="389" text-anchor="start" fill="#152c43" font-size="15" font-weight="400">Full-MSR</text>
+<path d="M705.0,384 L976.5987011420232,384" stroke="#152c43" stroke-width="2"/>
+<circle cx="976.5987011420232" cy="384" r="5" fill="#152c43"/>
+<text x="986.5987011420232" y="389" text-anchor="start" fill="#152c43" font-size="15" font-weight="700">261</text>
+<text x="976.5987011420232" y="406" text-anchor="middle" fill="#152c43" font-size="12" font-weight="400">230,000 queries</text>
+</svg>
